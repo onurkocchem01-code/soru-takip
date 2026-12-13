@@ -393,6 +393,84 @@ svg.ik{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;s
 @media(max-width:420px){.tabs .btn{font-size:11px;letter-spacing:-.3px;overflow:hidden;text-overflow:ellipsis}.tabs .ti{font-size:17px}}
 .tabs.alt-sekme{margin-top:-4px;background:transparent;padding:0;gap:6px}.tabs.alt-sekme .btn{flex:1;font-size:13px;min-height:36px;padding:6px 4px;flex-direction:row}
 .tabs.alt-sekme .btn.gh{background:#eef1f6}
+/* ================= 🎨 Görsel yenilik (Aralık 2026) =================
+   Canlı, yumuşak ve modern: renkli arka plan lekeleri, cam efektli başlık, yuvarlak kartlar ve renkli gölgeler,
+   degrade ana düğmeler, hap şeklinde sekmeler, daha büyük ve okunaklı sayı kutuları. Öğretmen/rehberlik ekranları da
+   aynı dili kullanır ama sakin kalır (animasyon kısa, renk vurguları ölçülü). */
+:root{--g1:#ec4899;--g2:#8b5cf6;--g3:#06b6d4;--gold:#f59e0b;--r-kart:22px;--golge:0 1px 2px #1e1b4b0d,0 8px 24px -6px #4c1d9524}
+body{background:
+  radial-gradient(900px 420px at -10% -8%,#fbcfe8aa,transparent 60%),
+  radial-gradient(700px 380px at 110% 4%,#c7d2feaa,transparent 60%),
+  radial-gradient(800px 500px at 50% 120%,#a5f3fc66,transparent 60%),#f6f5fb;background-attachment:fixed}
+header{background:#ffffffcc;-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-bottom:0;
+  box-shadow:0 1px 0 #ffffff,0 6px 20px -10px #4c1d9540;position:relative;z-index:5}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3))}
+header a{border-radius:12px;border-color:#e9e5f5;background:#fff;font-weight:700}
+.card{border:0;border-radius:var(--r-kart);box-shadow:var(--golge);background:#fff}
+.card h2,.card h3{letter-spacing:-.2px}
+/* Düğmeler */
+.btn{border-radius:14px;font-weight:800}
+.btn:not(.gh):not(.bad):not(.warn):not(.ok){background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 6px 16px -6px #db277799,inset 0 1px 0 #ffffff40}
+.btn:not(.gh):not(.bad):not(.warn):not(.ok):hover{background:linear-gradient(135deg,#db2777,#7c3aed)}
+.btn.ok:not(.gh):not(.bad):not(.warn){background:linear-gradient(135deg,#22c55e,#0d9488);box-shadow:0 6px 16px -6px #16a34a88,inset 0 1px 0 #ffffff40}
+.btn.bad{background:linear-gradient(135deg,#f43f5e,#dc2626)}
+.btn.warn{background:linear-gradient(135deg,#fbbf24,#f97316)}
+.btn.gh{border-color:#ece8f6;box-shadow:0 1px 2px #1e1b4b0f,0 4px 12px -8px #4c1d9540}
+.btn.big{border-radius:18px;min-height:56px;font-size:18px}
+.btn:active{transform:scale(.97)}
+/* Sekmeler: hap, seçili olan degrade */
+.tabs{background:#ffffffb3;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:20px;padding:5px;box-shadow:var(--golge)}
+.tabs .btn{border-radius:15px}
+.tabs .btn:not(.gh):not(.bad):not(.warn):not(.ok){background:linear-gradient(135deg,var(--g1),var(--g2));color:#fff;box-shadow:0 6px 14px -6px #8b5cf699}
+.tabs .btn:not(.gh) .ti svg{animation:zipla .35s ease-out}
+@keyframes zipla{0%{transform:scale(.7)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.tabs.alt-sekme{background:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.tabs.alt-sekme .btn.gh{background:#ffffffb3;box-shadow:none}
+/* Çipler */
+.chip{border-color:#ece8f6;box-shadow:0 1px 2px #1e1b4b0a}
+.chip.on:not(.kchip){background:linear-gradient(135deg,#fdf2f8,#f5f3ff);border-color:#c084fc;color:#6d28d9}
+/* Kutular (özet sayıları) */
+.kutu{border-radius:20px;box-shadow:var(--golge);position:relative;overflow:hidden}
+.kutu::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));opacity:.85}
+.kutu b{font-size:32px;letter-spacing:-1px}
+/* Selam kartı */
+.selam{background:linear-gradient(135deg,#ec4899 0%,#8b5cf6 55%,#06b6d4 120%);border-radius:26px;box-shadow:0 14px 30px -12px #8b5cf6aa;position:relative;overflow:hidden}
+.selam::before,.selam::after{content:"";position:absolute;border-radius:50%;background:#ffffff1f}
+.selam::before{width:160px;height:160px;right:-40px;top:-60px}.selam::after{width:90px;height:90px;right:70px;bottom:-50px}
+.selam>*{position:relative}
+/* Giriş alanları */
+input,select,textarea{border:2px solid #ece8f6;border-radius:14px;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus,input.tus-odak{outline:none;border-color:#a78bfa;box-shadow:0 0 0 4px #ede9fe}
+input[type=number]{font-weight:800;font-size:18px;text-align:center}
+input[type=password]{font-weight:800}
+/* Mesajlar */
+.msg{border-radius:16px}
+.msg.ok{background:linear-gradient(135deg,#dcfce7,#ccfbf1)}
+/* ---------- 🔢 Tuş takımı ---------- */
+#tusTakimi{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#ffffffee;-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);
+  border-radius:28px 28px 0 0;box-shadow:0 -10px 40px -12px #4c1d9566;padding:12px 14px calc(14px + env(safe-area-inset-bottom));
+  transform:translateY(110%);transition:transform .22s cubic-bezier(.2,.9,.3,1.1);max-width:520px;margin:0 auto}
+#tusTakimi.acik{transform:none}
+body.tus-acik main{padding-bottom:calc(var(--tus-h,330px) + 20px)}
+.tus-ust{display:flex;align-items:center;gap:10px;margin:2px 4px 10px}
+.tus-ad{font-size:13px;font-weight:800;color:#6b7280;text-transform:uppercase;letter-spacing:.4px;max-width:40%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tus-deger{flex:1;text-align:right;font-size:34px;font-weight:900;color:#1e1b4b;letter-spacing:-.5px;min-height:42px}
+.tus-noktalar{flex:1;display:flex;justify-content:center;gap:10px;min-height:42px;align-items:center}
+.tus-noktalar i{width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,var(--g1),var(--g2));animation:zipla .2s ease-out}
+.tus-ipucu{color:#c4b5fd;font-weight:800}
+.tus-kapat{border:0;background:#f3f0ff;color:#6d28d9;width:36px;height:36px;border-radius:50%;font-size:16px;font-weight:900;cursor:pointer}
+.tus-izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tus{border:0;border-radius:20px;min-height:60px;font:inherit;font-size:26px;font-weight:800;color:#1e1b4b;cursor:pointer;
+  background:linear-gradient(180deg,#fff,#f5f3ff);box-shadow:0 1px 0 #fff inset,0 3px 0 #e4dcfb,0 6px 14px -8px #4c1d9555;
+  -webkit-tap-highlight-color:transparent;transition:transform .06s,box-shadow .06s;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.tus:active{transform:translateY(3px);box-shadow:0 0 0 #e4dcfb,0 2px 6px -4px #4c1d9555}
+.tus-ikincil{background:linear-gradient(180deg,#f8fafc,#eef2ff);color:#6d28d9;font-size:20px}
+.tus-tamam{background:linear-gradient(135deg,#22c55e,#0d9488);color:#fff;font-size:22px;box-shadow:0 3px 0 #0f766e,0 8px 16px -8px #0d948899}
+.tus-tamam:active{box-shadow:0 0 0 #0f766e}
+.tus-alt{grid-column:1/-1}.tus-alt .tus{width:100%;min-height:48px}
+@media (min-width:700px){#tusTakimi{bottom:16px;border-radius:28px}}
+.oto-tarih input{min-width:0;font-size:15px;padding:10px 8px}
+.oto-tarih label{min-width:0}
 </style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest">
@@ -404,7 +482,7 @@ svg.ik{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;s
 <meta name="apple-mobile-web-app-title" content="Soru Ödev">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 </head>
-<body data-p="ogretmen" data-url="" data-giris="" data-ilk="" data-api="https://script.google.com/macros/s/AKfycbz7BBViI851hkQ6zJGq_a7DOffWaVyOQ2Wp0HDwLNayKDwvMWdeR22twZIPzzvfiJh4/exec" data-surum="1468fa3e89" data-fb="{&quot;apiKey&quot;: &quot;AIzaSyByL7e2ho3UmkYHTKLhIX15bqrlO7qGXRc&quot;, &quot;authDomain&quot;: &quot;soru-takip-bildirim.firebaseapp.com&quot;, &quot;projectId&quot;: &quot;soru-takip-bildirim&quot;, &quot;messagingSenderId&quot;: &quot;202584222462&quot;, &quot;appId&quot;: &quot;1:202584222462:web:32e3fda3e4093580a6d3af&quot;, &quot;vapidKey&quot;: &quot;BKXDgAAZMIJWbv-S185q3vDWbpcZA8hTx51GhdKCzteNmexG5Yd4vk48KCSx1P2NW_itqmbH1njAEQnKp5obB2Q&quot;}">
+<body data-p="ogretmen" data-url="" data-giris="" data-ilk="" data-api="https://script.google.com/macros/s/AKfycbz7BBViI851hkQ6zJGq_a7DOffWaVyOQ2Wp0HDwLNayKDwvMWdeR22twZIPzzvfiJh4/exec" data-surum="ffc0eec056" data-fb="{&quot;apiKey&quot;: &quot;AIzaSyByL7e2ho3UmkYHTKLhIX15bqrlO7qGXRc&quot;, &quot;authDomain&quot;: &quot;soru-takip-bildirim.firebaseapp.com&quot;, &quot;projectId&quot;: &quot;soru-takip-bildirim&quot;, &quot;messagingSenderId&quot;: &quot;202584222462&quot;, &quot;appId&quot;: &quot;1:202584222462:web:32e3fda3e4093580a6d3af&quot;, &quot;vapidKey&quot;: &quot;BKXDgAAZMIJWbv-S185q3vDWbpcZA8hTx51GhdKCzteNmexG5Yd4vk48KCSx1P2NW_itqmbH1njAEQnKp5obB2Q&quot;}">
 <header><div class="marka"><img class="klv" alt="" src="data:image/png;base64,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"><div><img id="yz" class="yz" alt="Eğitim Atölyesi" src="data:image/png;base64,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"><div id="kurumAd" class="kurum-ad hide"></div><div id="baslik" class="alt">Soru ve Ödev Takip</div></div></div><span id="ust"></span></header>
 <main id="app"><div class="card dar mute">Yükleniyor…</div></main>
 <div id="modal"></div>
@@ -754,7 +832,7 @@ async function girisCiz(ad, hata){
     app.querySelector("#yonGir2").onclick = e => { e.preventDefault(); yonCiz(); };
     return;
   }
-  app.innerHTML = `<div class="card dar" style="text-align:center"><div style="display:flex;justify-content:center;margin-bottom:8px">${girisAd === "Rehberlik" ? '<div class="hero-ik">${ico("pusula")}</div>' : avatar(girisAd).replace('class="av"', 'class="av" style="width:64px;height:64px;font-size:22px;' + 'background:' + PALET[[...girisAd].reduce((a, c) => a + c.charCodeAt(0), 0) % PALET.length] + '"')}</div><h2>${girisAd === "Rehberlik" ? "Rehberlik" : esc(girisAd)}</h2>
+  app.innerHTML = `<div class="card dar" style="text-align:center"><div style="display:flex;justify-content:center;margin-bottom:8px">${girisAd === "Rehberlik" ? `<div class="hero-ik">${ico("pusula")}</div>` : avatar(girisAd).replace('class="av"', 'class="av" style="width:64px;height:64px;font-size:22px;' + 'background:' + PALET[[...girisAd].reduce((a, c) => a + c.charCodeAt(0), 0) % PALET.length] + '"')}</div><h2>${girisAd === "Rehberlik" ? "Rehberlik" : esc(girisAd)}</h2>
     <p class="mute" style="margin-top:-6px">Şifrenizi girin</p>
     <input id="p" type="password" inputmode="numeric" autocomplete="current-password" style="text-align:center;font-size:24px;letter-spacing:6px">
     <label style="display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;margin:12px 0 4px;cursor:pointer"><input type="checkbox" id="hat" checked style="width:20px;height:20px;margin:0"> Bu telefonda beni hatırla</label>
@@ -3149,6 +3227,125 @@ app.addEventListener("click", e => {
   e.preventDefault();
   if (kim) sorunAc();
 });
+/* ================= 🔢 TUŞ TAKIMI (dokunmatik ekranda sayı ve PIN girişi) =================
+   Telefonda/tablette (pointer: coarse) sayı kutularına ve PIN alanlarına dokununca telefon klavyesi yerine
+   uygulamanın kendi büyük tuş takımı açılır: 1–9, 0, ⌫ ve ✓ (aynı ekranda sonraki sayı kutusu varsa "İleri ›").
+   Kutunun değeri değişince "input", kapanınca "change" olayı gider: ekranlardaki mevcut kod aynen çalışır.
+   PIN/şifre alanında ✓ = Enter (giriş yapar). Öğretmen/yönetici şifresinde harf gerekirse "ABC" telefon klavyesine geçer.
+   Masaüstünde (fare) hiçbir şey değişmez. */
+const TUS_SECICI = 'input[type="number"], input[inputmode="numeric"], input[data-tus], input[data-tus-im]';
+const tusDokunmatik = () => { try { return matchMedia("(pointer: coarse)").matches; } catch (e) { return false; } };
+let TUS = null; // { inp, kutu }
+function tusUygun(inp){
+  return inp && inp.matches && inp.matches(TUS_SECICI) && !inp.disabled && !inp.readOnly && inp.dataset.tus !== "yok" && tusDokunmatik();
+}
+/* Telefon klavyesi açılmasın: kutular ekrana gelir gelmez inputmode="none" (ABC'ye geçilmişse dokunulmaz) */
+function tusIsaretle(kok){
+  if (!tusDokunmatik()) return;
+  (kok || document).querySelectorAll(TUS_SECICI).forEach(i => {
+    if (i.dataset.tusAbc || i.dataset.tus === "yok") return;
+    if (!i.dataset.tusIm) i.dataset.tusIm = i.getAttribute("inputmode") || "";
+    i.setAttribute("inputmode", "none");
+  });
+}
+function tusEtiket(inp){
+  if (inp.getAttribute("aria-label")) return inp.getAttribute("aria-label");
+  if (inp.id) { const l = document.querySelector(`label[for="${inp.id}"]`); if (l) return l.textContent.trim(); }
+  const l = inp.closest("label"); if (l) return l.textContent.replace(inp.value, "").trim();
+  const p = inp.previousElementSibling; if (p && /LABEL|SPAN|SMALL|B/.test(p.tagName)) return p.textContent.trim();
+  return inp.placeholder || (inp.type === "password" ? (inp.id === "opin" ? "PIN" : "Şifre") : "Sayı");
+}
+const tusGizli = inp => inp.type === "password";
+function tusSonraki(inp){
+  const kap = inp.closest(".modal, form, .card, .og-bugun, .tk-gun") || document;
+  const l = [...kap.querySelectorAll(TUS_SECICI)].filter(x => x.offsetParent !== null && !x.disabled && !x.readOnly);
+  const i = l.indexOf(inp);
+  return i >= 0 && i < l.length - 1 ? l[i + 1] : null;
+}
+function tusCiz(){
+  if (!TUS) return;
+  const { inp } = TUS, v = String(inp.value || ""), gizli = tusGizli(inp), sonraki = tusSonraki(inp);
+  const abc = gizli && inp.id !== "opin"; // öğretmen/yönetici şifresi harf içerebilir
+  let k = document.getElementById("tusTakimi");
+  if (!k) { k = document.createElement("div"); k.id = "tusTakimi"; k.setAttribute("role", "dialog"); document.body.appendChild(k); }
+  const ekran = gizli ? `<div class="tus-noktalar">${v ? [...v].map(() => "<i></i>").join("") : '<span class="tus-ipucu">PIN</span>'}</div>`
+    : `<div class="tus-deger">${esc(v) || '<span class="tus-ipucu">0</span>'}</div>`;
+  const tus = (d, s, c) => `<button type="button" class="tus ${c || ""}" data-tus-k="${d}" aria-label="${esc(s || d)}">${s || d}</button>`;
+  k.innerHTML = `<div class="tus-ust"><span class="tus-ad">${esc(tusEtiket(inp))}</span>${ekran}
+      <button type="button" class="tus-kapat" data-tus-k="kapat" aria-label="Kapat">✕</button></div>
+    <div class="tus-izgara">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => tus(String(n))).join("")}
+      ${abc ? tus("abc", "ABC", "tus-ikincil") : tus("sil", "⌫", "tus-ikincil")}${tus("0")}
+      ${sonraki && !gizli ? tus("ileri", "İleri ›", "tus-tamam") : tus("tamam", "✓", "tus-tamam")}
+      ${abc ? `<div class="tus-alt">${tus("sil", "⌫ Sil", "tus-ikincil")}</div>` : ""}</div>`;
+  k.classList.add("acik");
+  document.body.classList.add("tus-acik");
+  document.documentElement.style.setProperty("--tus-h", k.offsetHeight + "px");
+}
+function tusAc(inp){
+  if (TUS && TUS.inp === inp) return;
+  if (TUS) TUS.inp.classList.remove("tus-odak");
+  TUS = { inp };
+  inp.classList.add("tus-odak");
+  tusCiz();
+  setTimeout(() => { try { inp.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {} }, 30);
+}
+function tusKapat(degisti){
+  if (!TUS) return;
+  const inp = TUS.inp;
+  TUS = null;
+  inp.classList.remove("tus-odak");
+  const k = document.getElementById("tusTakimi");
+  if (k) k.classList.remove("acik");
+  document.body.classList.remove("tus-acik");
+  if (degisti !== false) inp.dispatchEvent(new Event("change", { bubbles: true }));
+  try { inp.blur(); } catch (e) {}
+}
+function tusBas(t){
+  if (!TUS) return;
+  const inp = TUS.inp;
+  try { if (navigator.vibrate) navigator.vibrate(8); } catch (e) {}
+  if (t === "kapat") return tusKapat();
+  if (t === "abc") { // telefon klavyesine geç (harfli şifre)
+    inp.dataset.tusAbc = "1"; inp.setAttribute("inputmode", "text");
+    tusKapat(false); setTimeout(() => inp.focus(), 50); return;
+  }
+  if (t === "tamam") {
+    const enter = tusGizli(inp);
+    tusKapat();
+    if (enter) inp.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+    return;
+  }
+  if (t === "ileri") { const s = tusSonraki(inp); inp.dispatchEvent(new Event("change", { bubbles: true })); if (s) { TUS.inp.classList.remove("tus-odak"); TUS = null; tusAc(s); } else tusKapat(); return; }
+  let v = String(inp.value || "");
+  if (t === "sil") v = v.slice(0, -1);
+  else {
+    const max = Number(inp.getAttribute("maxlength")) || (inp.id === "opin" ? 6 : tusGizli(inp) ? 12 : 6);
+    if (v.length >= max) return;
+    v = v === "0" && !tusGizli(inp) ? t : v + t;
+    const ust = Number(inp.max);
+    if (inp.max !== "" && !isNaN(ust) && Number(v) > ust) v = String(ust);
+  }
+  inp.value = v;
+  inp.dispatchEvent(new Event("input", { bubbles: true }));
+  tusCiz();
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("#tusTakimi [data-tus-k]");
+  if (b) { e.preventDefault(); return tusBas(b.dataset.tusK); }
+}, true);
+document.addEventListener("pointerdown", e => {
+  const inp = e.target.closest && e.target.closest(TUS_SECICI);
+  if (inp && tusUygun(inp) && !inp.dataset.tusAbc) {
+    if (inp.getAttribute("inputmode") !== "none") { if (!inp.dataset.tusIm) inp.dataset.tusIm = inp.getAttribute("inputmode") || ""; inp.setAttribute("inputmode", "none"); }
+    tusAc(inp); return;
+  }
+  if (e.target.closest("#tusTakimi")) { e.preventDefault(); return; } // odak kutuda kalsın
+  if (TUS) tusKapat();
+}, true);
+document.addEventListener("focusin", e => { if (tusUygun(e.target) && !e.target.dataset.tusAbc) tusAc(e.target); });
+document.addEventListener("keydown", e => { if (TUS && e.key === "Escape") tusKapat(); });
+try { new MutationObserver(() => { tusIsaretle(); if (TUS && !document.body.contains(TUS.inp)) tusKapat(false); }).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
+tusIsaretle();
 /* ================= BAŞLAT ================= */
 if (!API && (typeof google === "undefined" || !google.script)) {
   app.innerHTML = `<div class="card dar msg bad">Bu dosya doğrudan açılmaz.<br><br>Apps Script'te <b>Dağıt → Yeni dağıtım → Web uygulaması</b> yapıp size verilen <b>…/exec</b> ile biten linki açın.</div>`;
