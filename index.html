@@ -471,6 +471,11 @@ body.tus-acik main{padding-bottom:calc(var(--tus-h,330px) + 20px)}
 @media (min-width:700px){#tusTakimi{bottom:16px;border-radius:28px}}
 .oto-tarih input{min-width:0;font-size:15px;padding:10px 8px}
 .oto-tarih label{min-width:0}
+/* Hedef haritası */
+.hd-tablo th,.hd-tablo td{padding:6px 4px;vertical-align:middle}.hd-tablo td:first-child{white-space:normal;font-size:13px;min-width:84px}
+.hd-in{width:54px;text-align:center;padding:6px 4px;font-weight:800;font-size:15px}.hd-in.elle{border-color:var(--pri)}
+.hd-in.iyi{background:#dcfce7}.hd-in.orta{background:#fef3c7}.hd-in.zayif{background:#fee2e2}
+.hd-uni{margin-top:8px;font-size:16px}.hd-yil td small{display:block;font-size:11px}.hd-yil .tk-p:empty{display:none}
 </style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest">
@@ -482,7 +487,7 @@ body.tus-acik main{padding-bottom:calc(var(--tus-h,330px) + 20px)}
 <meta name="apple-mobile-web-app-title" content="Soru Ödev">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 </head>
-<body data-p="ogretmen" data-url="" data-giris="" data-ilk="" data-api="https://script.google.com/macros/s/AKfycbz7BBViI851hkQ6zJGq_a7DOffWaVyOQ2Wp0HDwLNayKDwvMWdeR22twZIPzzvfiJh4/exec" data-surum="618a854eec" data-fb="{&quot;apiKey&quot;: &quot;AIzaSyByL7e2ho3UmkYHTKLhIX15bqrlO7qGXRc&quot;, &quot;authDomain&quot;: &quot;soru-takip-bildirim.firebaseapp.com&quot;, &quot;projectId&quot;: &quot;soru-takip-bildirim&quot;, &quot;messagingSenderId&quot;: &quot;202584222462&quot;, &quot;appId&quot;: &quot;1:202584222462:web:32e3fda3e4093580a6d3af&quot;, &quot;vapidKey&quot;: &quot;BKXDgAAZMIJWbv-S185q3vDWbpcZA8hTx51GhdKCzteNmexG5Yd4vk48KCSx1P2NW_itqmbH1njAEQnKp5obB2Q&quot;}">
+<body data-p="ogretmen" data-url="" data-giris="" data-ilk="" data-api="https://script.google.com/macros/s/AKfycbz7BBViI851hkQ6zJGq_a7DOffWaVyOQ2Wp0HDwLNayKDwvMWdeR22twZIPzzvfiJh4/exec" data-surum="7a0a0b5798" data-fb="{&quot;apiKey&quot;: &quot;AIzaSyByL7e2ho3UmkYHTKLhIX15bqrlO7qGXRc&quot;, &quot;authDomain&quot;: &quot;soru-takip-bildirim.firebaseapp.com&quot;, &quot;projectId&quot;: &quot;soru-takip-bildirim&quot;, &quot;messagingSenderId&quot;: &quot;202584222462&quot;, &quot;appId&quot;: &quot;1:202584222462:web:32e3fda3e4093580a6d3af&quot;, &quot;vapidKey&quot;: &quot;BKXDgAAZMIJWbv-S185q3vDWbpcZA8hTx51GhdKCzteNmexG5Yd4vk48KCSx1P2NW_itqmbH1njAEQnKp5obB2Q&quot;}">
 <header><div class="marka"><img class="klv" alt="" src="data:image/png;base64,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"><div><img id="yz" class="yz" alt="Eğitim Atölyesi" src="data:image/png;base64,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"><div id="kurumAd" class="kurum-ad hide"></div><div id="baslik" class="alt">Soru ve Ödev Takip</div></div></div><span id="ust"></span></header>
 <main id="app"><div class="card dar mute">Yükleniyor…</div></main>
 <div id="modal"></div>
@@ -1719,6 +1724,7 @@ const SINIF_A = ["ykRapor", "ykRaporKapat", "ykRaporGoster", "ykRaporIndir", "yk
 const YK = { var: ["✓", "Var"], yok: ["✗", "Yok"], gec: ["⏰", "Geç"], izinli: ["📄", "İzinli"] };
 const OD = { yapti: ["✓", "Yaptı"], eksik: ["½", "Eksik"], yapmadi: ["✗", "Yapmadı"] };
 const sinifAdi = s => s === "TYT" ? "TYT" : /^Eski \d+$/.test(s) ? s.slice(5) + ". sınıf (eski program)" : /^\d+$/.test(s) ? s + ". sınıf" : s;
+const ODEV_KONU_UZ = 1000; // ödev konusu: birden fazla konu " · " ile
 const konuYazi = k => k ? [k.unite, k.konu, k.alt].filter(Boolean).join(" › ") : "";
 const tarihTr = t => t ? new Date(t + "T12:00:00").toLocaleDateString("tr-TR", { day: "numeric", month: "short", weekday: "short" }) : "";
 const sbBaslik = s => `${esc(s.id)}${s.bolum ? ` <span class="badge">${esc(s.bolum)}</span>` : ""}`;
@@ -1977,7 +1983,7 @@ function odevFormCiz(){
     ${f.hedef === "ogrenci" ? `<div class="chips" style="margin-top:8px">${v.ogrenciler.map(a => `<button class="chip ${f.ogrenciler.includes(a) ? "on" : ""}" data-a="odOgr" data-o="${esc(a)}">${esc(a)}</button>`).join("")}</div>
       <div class="mute" style="font-size:13px;margin-top:4px">${f.ogrenciler.length} öğrenci seçildi</div>` : ""}
     <label for="odKonu">Konu</label>
-    <div class="flex"><input id="odKonu" maxlength="300" style="flex:1;width:auto" placeholder="Listeden seçin ya da yazın" value="${esc(f.konu)}"><button class="btn gh sm" data-a="odKonuSec">📍 Listeden</button></div>
+    <div class="flex"><textarea id="odKonu" maxlength="${ODEV_KONU_UZ}" rows="${f.konu && f.konu.length > 40 ? 3 : 1}" style="flex:1;width:auto;resize:vertical" placeholder="Listeden seçin (birden fazla olabilir) ya da yazın">${esc(f.konu)}</textarea><button class="btn gh sm" data-a="odKonuSec">📍 Listeden</button></div>
     <label for="odAck">Açıklama</label><input id="odAck" maxlength="300" placeholder="ör. Test 4, 1-20. sorular" value="${esc(f.aciklama)}">
     <div class="flex"><div style="flex:1;min-width:140px"><label for="odSoru">Ortalama soru sayısı</label><input id="odSoru" type="number" inputmode="numeric" min="1" max="5000" placeholder="ör. 40" value="${esc(f.soru || "")}"></div>
       <div style="flex:1;min-width:140px"><label for="odTeslim">Teslim tarihi</label><input id="odTeslim" type="date" min="${duz ? gunEkle(f.tarih, 1) : yarin}" value="${esc(f.teslim)}"></div></div>
@@ -2008,7 +2014,7 @@ function odevDetayCiz(){
 }
 /* Konu seçici: dersin konu listesi, şubenin sınıfına göre süzülür ("Tüm sınıflar" ile hepsi) */
 /* coklu: konulara dokununca seçilir/bırakılır, "Kaydet" ile hepsi döner (listedeki sırayla) */
-async function konuSecModal(ders, ops, coklu){
+async function konuSecModal(ders, ops, coklu, ipucu){
   ops = ops || (SB.veri ? { sinif: String(SB.veri.sube.sinif), kal: SB.veri.kaldigi[ders], islenen: (SB.veri.islenen || {})[ders] } : {});
   if (!KONU[ders]) {
     try { KONU[ders] = await yukle(() => run("konuListesi", kim, ders)); } catch (e) { alert(e.message); return null; }
@@ -2048,7 +2054,7 @@ async function konuSecModal(ders, ops, coklu){
     m.innerHTML = `<div class="modal"><div class="card konu-modal"><h3>📍 ${esc(ders)} konuları</h3>
       <input id="kara" placeholder="🔍 Konu ara" autocomplete="off">
       ${sinifVar ? `<label style="display:flex;align-items:center;gap:8px;margin:8px 0;font-weight:600"><input type="checkbox" id="khepsi" style="width:18px;height:18px;margin:0" ${hepsi ? "checked" : ""}> Tüm sınıfların konuları</label>` : ""}
-      ${coklu ? '<div class="mute" style="font-size:13px;margin:4px 0">Birden fazla konu seçebilirsiniz; hepsi işlendi olarak kaydedilir, en sondaki kaldığı yer olur.</div>' : ""}
+      ${coklu ? `<div class="mute" style="font-size:13px;margin:4px 0">${esc(ipucu || "Birden fazla konu seçebilirsiniz; hepsi işlendi olarak kaydedilir, en sondaki kaldığı yer olur.")}</div>` : ""}
       <div class="konu-liste" id="kliste">${liste()}</div>
       ${coklu ? `<div class="flex" style="margin-top:10px;gap:8px"><button class="btn gh" data-k="">Vazgeç</button><span class="sp"></span><button class="btn ok" data-kaydet="1" id="kkaydet" disabled>Kaydet</button></div>`
         : '<button class="btn gh big" data-k="" style="margin-top:10px">Vazgeç</button>'}</div></div>`;
@@ -2125,7 +2131,9 @@ async function sinifTikla(a, b){
     case "odevYeni": { const kal = SB.veri.kaldigi[SB.ders]; SB.form = { konu: kal ? konuYazi(kal) : "", aciklama: "", teslim: "", soru: "", hedef: "sube", ogrenciler: [], dagitim: "" }; SB.mod = "odevForm"; return ciz(); }
     case "odKonuSec": {
       odevFormOku();
-      const k = await konuSecModal(SB.form.ders || SB.ders); if (k) SB.form.konu = konuYazi(k); return ciz();
+      const k = await konuSecModal(SB.form.ders || SB.ders, null, true, "Ödeve girecek bir ya da birden fazla konuya dokunun, sonra Kaydet.");
+      if (k && k.length) SB.form.konu = k.map(konuYazi).join(" · ").slice(0, ODEV_KONU_UZ);
+      return ciz();
     }
     case "odHedef": odevFormOku(); SB.form.hedef = b.dataset.k; return ciz();
     case "odOgr": { odevFormOku(); const a = b.dataset.o, l = SB.form.ogrenciler; SB.form.ogrenciler = l.includes(a) ? l.filter(x => x !== a) : l.concat(a); return ciz(); }
@@ -2398,7 +2406,7 @@ async function ogrenciTikla(a, b){
    bitecek şekilde öğrencinin çalışma günlerine dağıtılır; öğrenci çözdüğünü "Sonuç gir" ile yazar. */
 let RT = null; // rehberlik: seçilen öğrencinin takip verisi
 const TKS = { o: { sekme: "sira", form: null }, r: { sekme: "soru", form: null, gunler: null } };
-const TK_SEKME = ["program", "odev", "sonuc", "konu"];
+const TK_SEKME = ["program", "odev", "sonuc", "konu", "hedef"];
 const tkCtx = () => kim && kim.ogrenci ? "o" : "r";
 const tkVeri = c => c === "o" ? (OV && OV.takip) : RT;
 const ymd = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
@@ -2409,13 +2417,13 @@ const kalanGun = t => Math.round((new Date(t + "T12:00:00") - new Date(bugunStr(
 const yuzde = (a, b) => b ? Math.min(100, Math.round(100 * a / b)) : 0;
 const tkKutu = (deger, ad, cls) => `<div class="kutu ${cls || ""}"><b>${deger}</b><span>${ad}</span></div>`;
 function tkNav(c, ekstra){
-  const l = ekstra.concat([["program", "📅 Program"], ["odev", "📝 Ödevler"], ["sonuc", "📈 Sonuçlar"], ["konu", "📊 Konular"]]);
+  const l = ekstra.concat([["program", "📅 Program"], ["odev", "📝 Ödevler"], ["sonuc", "📈 Sonuçlar"], ["konu", "📊 Konular"], ["hedef", "🎯 Hedef"]]);
   return `<div class="seg tk-seg">${l.map(([k, t]) => `<button class="${TKS[c].sekme === k ? "on" : ""}" data-a="tkSekme" data-s="${k}">${t}</button>`).join("")}</div>`;
 }
 function takipGovde(c){
   const T = tkVeri(c), S = TKS[c];
   if (!T) return '<div class="card mute">Yükleniyor…</div>';
-  return (S.form ? sonucFormHtml(c) : "") + ({ program: programHtml, odev: tkOdevHtml, sonuc: sonucHtml, konu: konuOzetHtml })[S.sekme](c);
+  return (S.form ? sonucFormHtml(c) : "") + ({ program: programHtml, odev: tkOdevHtml, sonuc: sonucHtml, konu: konuOzetHtml, hedef: hedefHtml })[S.sekme](c);
 }
 function dagitimHtml(){
   const T = RT, d = T.dagitim || "her", sec = TKS.r.gunler || (/^g:/.test(d) ? d.slice(2).split(",").map(Number) : []);
@@ -2684,6 +2692,84 @@ function planAc(o, hata, ops){
   };
 }
 
+/* ================= 🎯 HEDEF HARİTASI: ders ders Eylül sonucu → aylık hedef / gerçekleşen → YKS hedefi =================
+   Öğrenci ekranında ve rehberlik Geçmiş › Öğrenci'de "🎯 Hedef" sekmesi. Hedefleri rehberlik koyar; ara hedefler
+   Eylül'den YKS'ye eşit artışla hesaplanır (ay tablosunda elle değiştirilebilir). Gerçekleşen netleri rehberlik ya da öğrenci girer. */
+let HED = { o: null, r: null };
+const HS = { o: { ay: null, duzen: false }, r: { ay: null, duzen: false } };
+const netYaz = v => v === null || v === undefined ? "" : String(v).replace(".", ",");
+const netGoster = v => v === null || v === undefined ? "·" : String(v).replace(".", ",");
+async function hedefYukle(c){
+  try {
+    const v = c === "o" ? await run("ogrenciHedef", kim) : await run("hedefHaritasi", kim, RT.ad);
+    v._ad = c === "r" ? RT.ad : ""; HED[c] = v;
+  } catch (e) { HED[c] = { hata: e.message, _ad: c === "r" && RT ? RT.ad : "" }; }
+  c === "o" ? ogrenciCiz() : ciz();
+}
+function hedefHtml(c){
+  const H = HED[c], S = HS[c], reh = c === "r";
+  if (!H || (reh && H._ad !== RT.ad)) {
+    if (!S.yuk) { S.yuk = true; setTimeout(() => hedefYukle(c).finally(() => { S.yuk = false; })); }
+    return '<div class="card mute">Yükleniyor…</div>';
+  }
+  if (H.hata) return `<div class="card msg bad">${esc(H.hata)}</div>`;
+  const ay = S.ay || H.buAy, ayAd = (H.aylar.find(a => a.ay === ay) || {}).ad || "";
+  let h = `<div class="card"><div class="flex"><h3 style="margin:0">🎯 Hedef haritası</h3><span class="sp"></span>${reh && !S.duzen ? '<button class="btn sm gh" data-a="hdDuzen">✏️ Hedefleri düzenle</button>' : ""}</div>
+    ${H.uni || H.bolum ? `<div class="hd-uni">🎓 <b>${esc(H.uni)}</b>${H.bolum ? ` · ${esc(H.bolum)}` : ""}</div>` : `<p class="mute" style="margin:6px 0 0">${reh ? "Üniversite ve bölüm hedefi henüz yazılmadı." : "Üniversite hedefini rehberlik yazacak."}</p>`}</div>`;
+  if (reh && S.duzen) {
+    return h + `<div class="card dar"><h3 style="margin-top:0">✏️ Başlangıç ve YKS hedefleri</h3>
+      <div class="flex"><div style="flex:2;min-width:160px"><label for="hdUni">Üniversite</label><input id="hdUni" maxlength="120" value="${esc(H.uni)}" placeholder="ör. Hacettepe Üniversitesi"></div>
+        <div style="flex:2;min-width:160px"><label for="hdBolum">Bölüm</label><input id="hdBolum" maxlength="120" value="${esc(H.bolum)}" placeholder="ör. Tıp"></div></div>
+      <div class="tablo-kap" style="margin-top:12px"><table class="rapor tablo hd-tablo"><thead><tr><th>Ders</th><th class="s">Eylül sonucu</th><th class="s">YKS hedefi</th></tr></thead>
+      <tbody>${H.dersler.map(d => `<tr><td><b>${esc(d.ad)}</b> <span class="mute">(${d.soru})</span></td>
+        <td class="s"><input class="hd-in" id="he-${d.k}" inputmode="decimal" value="${netYaz(d.e)}"></td><td class="s"><input class="hd-in" id="hy-${d.k}" inputmode="decimal" value="${netYaz(d.y)}"></td></tr>`).join("")}</tbody></table></div>
+      <p class="mute" style="font-size:13px;margin:8px 0 0">Ekim–Mayıs ara hedefleri Eylül sonucundan YKS hedefine eşit artışla hesaplanır. Bir ayı farklı yapmak için o ayın tablosunda hedefi değiştirin.</p>
+      <div class="flex" style="margin-top:12px"><button class="btn" data-a="hdKaydet" data-m="duzen">Kaydet</button><button class="btn gh" data-a="hdDuzen">Vazgeç</button></div></div>`;
+  }
+  const tyt = H.dersler.filter(d => d.k.startsWith("tyt"));
+  const topla = f => { const l = tyt.map(f).filter(x => x !== null && x !== undefined); return l.length ? Math.round(l.reduce((t, x) => t + x, 0) * 4) / 4 : null; };
+  const durum = (g, hd) => g === null || hd === null ? "" : g >= hd ? "iyi" : g >= hd - 2 ? "orta" : "zayif";
+  h += `<div class="card"><div class="chips">${H.aylar.map(a => `<button class="chip ${a.ay === ay ? "on" : ""}" data-a="hdAy" data-ay="${a.ay}">${esc(a.ad)}</button>`).join("")}</div>
+    <div class="tablo-kap" style="margin-top:10px"><table class="rapor tablo hd-tablo"><thead><tr><th>Ders</th><th class="s">Eylül</th><th class="s">Hedef</th><th class="s">Net</th><th class="s">YKS</th></tr></thead>
+    <tbody>${H.dersler.map(d => { const a = d.aylar.find(x => x.ay === ay);
+      return `<tr><td><b>${esc(d.ad)}</b></td><td class="s mute">${netGoster(d.e)}</td>
+        <td class="s">${reh ? `<input class="hd-in${a.elle ? " elle" : ""}" id="hh-${d.k}" inputmode="decimal" value="${a.elle ? netYaz(a.h) : ""}" placeholder="${netYaz(a.h)}" title="${a.elle ? "Elle yazılmış hedef (silerseniz otomatiğe döner)" : "Otomatik hedef"}">` : `<b>${netGoster(a.h)}</b>`}</td>
+        <td class="s"><input class="hd-in ${durum(a.g, a.h)}" id="hg-${d.k}" inputmode="decimal" value="${netYaz(a.g)}" title="${a.kim ? "Giren: " + esc(a.kim) : ""}"></td>
+        <td class="s"><b>${netGoster(d.y)}</b></td></tr>`; }).join("")}</tbody>
+    <tfoot><tr><td><b>TYT</b></td><td class="s">${netGoster(topla(d => d.e))}</td><td class="s"><b>${netGoster(topla(d => d.aylar.find(x => x.ay === ay).h))}</b></td><td class="s"><b>${netGoster(topla(d => d.aylar.find(x => x.ay === ay).g))}</b></td><td class="s"><b>${netGoster(topla(d => d.y))}</b></td></tr></tfoot></table></div>
+    <p class="mute" style="font-size:13px;margin:8px 0">${esc(ayAd)} denemesinin netlerini <b>Net</b> sütununa yazın (ör. 17,25). ${reh ? "Hedefi boş bırakılan ay otomatik hesaplanır." : "Hedefleri rehberlik belirler."}</p>
+    <button class="btn" data-a="hdKaydet" data-m="ay">💾 ${esc(ayAd)} netlerini kaydet</button></div>`;
+  // Yıl özeti: gerçekleşen / hedef
+  h += `<div class="card"><h3 style="margin-top:0">📋 Yıl özeti</h3><div class="tablo-kap"><table class="rapor tablo hd-tablo hd-yil"><thead><tr><th>Ders</th><th class="s">Eylül</th>${H.aylar.map(a => `<th class="s">${esc(a.ad.slice(0, 3))}</th>`).join("")}<th class="s">YKS</th></tr></thead>
+    <tbody>${H.dersler.map(d => `<tr><td><b>${esc(d.ad)}</b></td><td class="s mute">${netGoster(d.e)}</td>${d.aylar.map(a => `<td class="s"><span class="tk-p ${durum(a.g, a.h)}">${netGoster(a.g)}</span><small class="mute">${a.h === null ? "" : netGoster(a.h)}</small></td>`).join("")}<td class="s"><b>${netGoster(d.y)}</b></td></tr>`).join("")}</tbody></table></div>
+    <p class="mute" style="font-size:13px;margin:8px 0 0">Üstte gerçekleşen net, altında o ayın hedefi. Yeşil: hedefe ulaştı · sarı: 2 nete kadar geride · kırmızı: daha geride.</p></div>`;
+  return h;
+}
+async function hdTikla(a, b){
+  const c = tkCtx(), S = HS[c], H = HED[c];
+  switch (a) {
+    case "hdAy": S.ay = b.dataset.ay; return c === "o" ? ogrenciCiz() : ciz();
+    case "hdDuzen": S.duzen = !S.duzen; return ciz();
+    case "hdKaydet": {
+      const v = id => { const e = app.querySelector("#" + id); return e ? e.value.trim() : undefined; };
+      let x;
+      if (b.dataset.m === "duzen") {
+        x = { uni: v("hdUni"), bolum: v("hdBolum"), d: {} };
+        H.dersler.forEach(d => { x.d[d.k] = { e: v("he-" + d.k), y: v("hy-" + d.k) }; });
+      } else {
+        x = { ay: S.ay || H.buAy, g: {} };
+        H.dersler.forEach(d => { x.g[d.k] = v("hg-" + d.k); });
+        if (c === "r") { x.h = {}; H.dersler.forEach(d => { x.h[d.k] = v("hh-" + d.k); }); }
+      }
+      try {
+        const r = await yukle(() => c === "o" ? run("ogrenciHedefKaydet", kim, x) : run("hedefKaydet", kim, RT.ad, x));
+        r._ad = c === "r" ? RT.ad : ""; HED[c] = r; mesaj = r.mesaj || ""; if (b.dataset.m === "duzen") S.duzen = false;
+      } catch (e) { alert(e.message); }
+      return c === "o" ? ogrenciCiz() : ciz();
+    }
+  }
+}
+const HD_A = ["hdAy", "hdDuzen", "hdKaydet"];
 /* ================= 📚 İşlenen konular · 📝 Ödevler (rehberlik Geçmiş) ================= */
 let Gi = null, Go = null;
 function filtreKart(on, ek){
@@ -2785,6 +2871,7 @@ app.addEventListener("click", async e => {
   if (OGR_A.includes(a)) return ogrenciTikla(a, b);
   if (TK_A.includes(a)) return tkTikla(a, b);
   if (TP_A.includes(a)) return takipTikla(a, b);
+  if (HD_A.includes(a)) return hdTikla(a, b);
   switch (a) {
     case "gFiltre": return gFiltreYukle(b.dataset.k);
     case "ikIndir": return csvIndir("islenen-konular.csv", [["Tarih", "Şube", "Ders", "Sınıf", "Ünite / tema", "Konu", "Alt başlık", "Öğretmen"]].concat(Gi.satirlar.map(x => [trTarih(x.tarih), x.sube, x.ders, x.sinif, x.unite, x.konu, x.alt, x.ogretmen])));
